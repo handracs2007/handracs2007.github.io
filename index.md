@@ -20,15 +20,6 @@
 #### Certification
  <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="9a5855d4-e718-4214-ab10-93dec4bc015a" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
 
-#### Employers
- - Securemetric Bhd. [Active] ([site](https://www.securemetric.com/))
- - Intimap Indonesia ([site](http://www.intimap.com/))
- - BiNus University ([site](https://binus.ac.id/))
-
-#### Links
- - My Medium ([https://handra.medium.com/](https://handra.medium.com/))
- - CertCycle ([https://beta.cert-cycle.com/](https://beta.cert-cycle.com/))
-
 ## Contact
 If you want to contact me, feel free to email me at: [me@handracs.info](mailto:me@handracs.info).
 
