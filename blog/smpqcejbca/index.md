@@ -33,4 +33,4 @@ EJBCA is a robust, open-source PKI management system developed by Keyfactor. It 
 For more information on Securemetric’s post-quantum readiness initiatives and how EJBCA can help secure your digital infrastructure, visit [Securemetric](https://www.securemetric.com/) and [EJBCA](https://www.keyfactor.com/products/ejbca-enterprise/).
 
 ---
-> Copyright &copy; 2020-2024 Handra. All Rights Reserved.
+> Copyright &copy; 2020-2026 Handra. All Rights Reserved.
