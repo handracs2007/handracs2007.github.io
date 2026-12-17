@@ -33,4 +33,4 @@ If you would like to contact us to understand more about this Disclaimer or wish
 This document was last updated on September 27, 2020
 
 ---
-> Copyright &copy; 2020-2024 Handra. All Rights Reserved.
+> Copyright &copy; 2020-2026 Handra. All Rights Reserved.

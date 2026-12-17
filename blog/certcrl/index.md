@@ -201,4 +201,4 @@ Cheers
 
 ---
 
-> Copyright &copy; 2020-2024 Handra. All Rights Reserved.
+> Copyright &copy; 2020-2026 Handra. All Rights Reserved.
