@@ -5,6 +5,7 @@
 Welcome to my blog. You can find lists of my blogposts below.
 
 #### Blogposts
+ - 2026-12-23 - Preparing for 47-Day TLS Certificates ([let's go](tls47days))
  - 2026-12-17 - Post-Quantum Certificates with OpenSSL 3.5 ([let's go](pqcopenssl))
  - 2024-06-30 - Securemetric and Post-Quantum Readiness with EJBCA ([let's go](smpqcejbca))
  - 2021-12-12 - Check Certificate Revocation Status via OCSP ([let's go](certocsp))
